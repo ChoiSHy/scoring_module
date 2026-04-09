@@ -1,0 +1,41 @@
+{
+  "request_id": "req-sample-003",
+  "question": {
+    "id": "Q003",
+    "content": "뉴턴의 운동 제2법칙(가속도의 법칙)을 설명하고, 질량 5kg인 물체에 20N의 힘이 작용할 때 가속도를 구하시오.",
+    "subject": "물리학",
+    "grade": 10,
+    "max_score": 8
+  },
+  "rubric": {
+    "total_score": 8,
+    "criteria": [
+      {
+        "id": "C1",
+        "name": "제2법칙 개념 설명",
+        "score": 3,
+        "description": "F=ma 관계식과 함께 힘, 질량, 가속도의 관계를 올바르게 서술해야 함",
+        "keywords": ["F=ma", "가속도", "질량", "비례", "반비례"]
+      },
+      {
+        "id": "C2",
+        "name": "수치 계산 및 단위",
+        "score": 3,
+        "description": "a = F/m = 20/5 = 4 m/s² 로 계산 과정과 단위를 명시해야 함",
+        "keywords": ["4", "m/s²", "20", "5"]
+      },
+      {
+        "id": "C3",
+        "name": "물리적 의미 서술",
+        "score": 2,
+        "description": "같은 힘이면 질량이 클수록 가속도가 작아지는 물리적 의미를 설명해야 함",
+        "keywords": ["질량이 클수록", "가속도가 작다", "반비례"]
+      }
+    ]
+  },
+  "student_answer": {
+    "student_id": "STU-2024-003",
+    "content": "뉴턴 제2법칙은 힘과 운동에 관한 법칙이다. 힘이 세면 물체가 빨리 움직인다. 5kg 물체에 20N이 작용하면 가속도는 약 4 정도 된다.",
+    "submitted_at": "2025-04-09T11:00:00Z"
+  }
+}
